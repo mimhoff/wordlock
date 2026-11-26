@@ -66,3 +66,16 @@ Regenerate with `node scripts/build-wordlists.mjs`.
 
 **Any change to `answers.ts` changes every daily puzzle**, including adding words at the end: the date
 hash picks a word by scaling across the whole list's length. Treat the list as frozen once players are on it.
+
+## Licence
+
+The code is released under the [MIT License](LICENSE).
+
+The MIT License covers the source code only. The WordLock name, the app icons (the WOR / D🔒L / OCK grid and
+the padlock and key artwork) and the store listing text and graphics are not licensed for reuse: if you
+publish a fork, give it a different name and artwork.
+
+The word lists are generated from third-party data: the ENABLE dictionary (public domain), SCOWL
+(Copyright Kevin Atkinson; permissive licence, see the SCOWL distribution for its full notice) and
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (content CC BY-SA 4.0),
+which is used only to rank candidate answers.
